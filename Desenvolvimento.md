@@ -1,5 +1,5 @@
 # Descrição
-* Home onde você irá listar as notícias.
+* Home onde você irá listar as notícias. **OK**
 * Uma página que abre a notícia e mostra todas as informações dela e uma publicidade.
 * Uma página de contato com formulário de envio de contato.
 
