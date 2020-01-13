@@ -3,7 +3,7 @@ Bem vindo a tarefaPrestige wiki!
 # Descrição
 * Home onde você irá listar as notícias. **OK**
 * Uma página que abre a notícia e mostra todas as informações dela e uma publicidade. **OK**
-* Uma página de contato com formulário de envio de contato.
+* Uma página de contato com formulário de envio de contato. **OK**
 
 # Requisitos
 * Seu website precisa estar versionado com git. **OK**
